@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/lessons", "destination": "/" },
+    { "source": "/lesson/(.*)", "destination": "/" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
